@@ -38,22 +38,7 @@ Source repositories needed to build **any AOSP-based ROM** on the **Xiaomi Redmi
 
 ## 🚀 Quick start
 
-Run the setup script from your ROM root (it clones all five repositories, applies device patches and syncs dependencies):
-
-```bash
-export GH_TOKEN=YOUR_GITHUB_TOKEN
-curl -H "Authorization: token $GH_TOKEN" -sL https://raw.githubusercontent.com/sm7435-garnet/build_script/refs/heads/main/axion.sh | bash
-```
-
-| Script | ROM | Device / vendor branch |
-| --- | --- | :---: |
-| `axion.sh` | AxionOS | `sixteen` |
-| `lunaris.sh` | LunarisAOSP | `sixteen` |
-| `derpfest.sh` | DerpFest | `seventeen` |
-| `infinity.sh` | Infinity-X | `seventeen` |
-| `pixelcore.sh` | PixelCoreOS | `seventeen` |
-
-Then build:
+### build:
 
 ```bash
 source build/envsetup.sh
