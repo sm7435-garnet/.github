@@ -25,9 +25,9 @@ Source repositories needed to build **any AOSP-based ROM** on the **Xiaomi Redmi
 | --- | --- | --- |
 | [`android_device_xiaomi_garnet`](https://github.com/sm7435-garnet/android_device_xiaomi_garnet) | Device tree for `garnet` | `sixteen` · `seventeen` |
 | [`proprietary_vendor_xiaomi_garnet`](https://github.com/sm7435-garnet/proprietary_vendor_xiaomi_garnet) | Proprietary vendor blobs for `garnet` | `sixteen` · `seventeen` |
-| [`android_kernel_xiaomi_sm7435`](https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435) | SM7435 kernel source | `lineage-24.0` · `lineage-23.2` |
-| [`android_kernel_xiaomi_sm7435-devicetrees`](https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435-devicetrees) | Kernel devicetrees (DTS/DTSI), bindings & Makefiles | `lineage-24.0` · `lineage-23.2` |
-| [`android_kernel_xiaomi_sm7435-modules`](https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435-modules) | Out-of-tree kernel modules (audio, display, WLAN, touch…) | `lineage-24.0` · `lineage-23.2` |
+| [`android_kernel_xiaomi_sm7435`](https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435) | SM7435 kernel source | `lineage-24.0` |
+| [`android_kernel_xiaomi_sm7435-devicetrees`](https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435-devicetrees) | Kernel devicetrees (DTS/DTSI), bindings & Makefiles | `lineage-24.0` |
+| [`android_kernel_xiaomi_sm7435-modules`](https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435-modules) | Out-of-tree kernel modules (audio, display, WLAN, touch…) | `lineage-24.0` |
 
 ## 🌿 Branches
 
