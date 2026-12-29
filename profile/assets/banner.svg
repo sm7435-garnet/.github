@@ -55,7 +55,7 @@
   <text x="94" y="214" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="500" fill="#c7d2e4">Kernel sources for the Xiaomi Redmi Note 13 Pro 5G — any AOSP ROM</text>
 
   <!-- tags -->
-  <text x="94" y="252" font-family="'Cascadia Code', 'Consolas', 'Menlo', monospace" font-size="16" fill="#8ea1bd">kernel  ·  devicetrees  ·  modules  ·  device  ·  vendor  ·  build scripts</text>
+  <text x="94" y="252" font-family="'Cascadia Code', 'Consolas', 'Menlo', monospace" font-size="16" fill="#8ea1bd">kernel  ·  devicetrees  ·  kernel modules  ·  device tree  ·  vendor blobs</text>
 
   <!-- chip -->
   <g transform="translate(1035,150)">
