@@ -7,7 +7,7 @@
 [![Device](https://img.shields.io/badge/Device-Redmi%20Note%2013%20Pro%205G-ff6900?style=for-the-badge&logo=xiaomi&logoColor=white)](#-about)
 [![SoC](https://img.shields.io/badge/SoC-Snapdragon%207s%20Gen%202-e1002d?style=for-the-badge&logo=qualcomm&logoColor=white)](#-about)
 [![ROM](https://img.shields.io/badge/ROM-Any%20AOSP%20build-1f6feb?style=for-the-badge&logo=android&logoColor=white)](#-about)
-[![Repos](https://img.shields.io/badge/Repositories-11-181717?style=for-the-badge&logo=github&logoColor=white)](#-repositories)
+[![Repos](https://img.shields.io/badge/Repositories-10-181717?style=for-the-badge&logo=github&logoColor=white)](#-repositories)
 
 </div>
 
