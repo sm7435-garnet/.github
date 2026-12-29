@@ -36,6 +36,15 @@ Source repositories needed to build **any AOSP-based ROM** on the **Xiaomi Redmi
 | `lineage-24.0` · `seventeen` | **Android 17** | kernel, devicetrees, modules (`lineage-24.0`) · device tree, vendor (`seventeen`) |
 | `lineage-23.2` · `sixteen` | **Android 16 QPR2** | kernel, devicetrees, modules (`lineage-23.2`) · device tree, vendor (`sixteen`) |
 
+## 📷 MiuiCamera
+
+| Component | Repository | Branches |
+| --- | --- | --- |
+| Device tree | [PixelOS-Devices/android_device_xiaomi_garnet-miuicamera](https://github.com/PixelOS-Devices/android_device_xiaomi_garnet-miuicamera) | `seventeen` · `sixteen-qpr2` |
+| Vendor blobs | [NoPrincessHere/proprietary_vendor_xiaomi_garnet-miuicamera](https://gitlab.com/NoPrincessHere/proprietary_vendor_xiaomi_garnet-miuicamera) | `seventeen` · `sixteen-qpr2` |
+
+> `seventeen` → Android 17 · `sixteen-qpr2` → Android 16 QPR2
+
 ## 🚀 Quick start
 
 ### build:
