@@ -40,8 +40,8 @@ These repositories are meant to be a **shared kernel base for building any AOSP-
 
 | Branch | Android / ROM line | Notes |
 | :---: | --- | --- |
-| **`lineage-24.0`** | Android 16 (LineageOS 24.0 and compatible AOSP ROMs) | Default branch · most recent work |
-| **`lineage-23.2`** | Android 15 (LineageOS 23.2 and compatible AOSP ROMs) | Kept for Android 15 based builds |
+| **`lineage-24.0`** | **Android 17** (LineageOS 24.0 and compatible AOSP ROMs) | Default branch · most recent work |
+| **`lineage-23.2`** | **Android 16 QPR2** (LineageOS 23.2 and compatible AOSP ROMs) | Kept for Android 16 QPR2 based builds |
 
 > Branch availability can differ per repository — run `git branch -r` (or check the branch dropdown on GitHub) after cloning.
 
@@ -64,7 +64,7 @@ git clone -b lineage-24.0 https://github.com/sm7435-garnet/android_kernel_xiaomi
 git clone -b lineage-24.0 https://github.com/sm7435-garnet/android_kernel_xiaomi_sm7435-modules.git
 ```
 
-> **Tip:** Replace `lineage-24.0` with `lineage-23.2` when building an Android 15 based ROM. Place the repositories inside your ROM's `kernel/xiaomi/sm7435` tree (or the paths your device tree expects) before building the kernel.
+> **Tip:** Replace `lineage-24.0` with `lineage-23.2` when building an Android 16 QPR2 based ROM. Place the repositories inside your ROM's `kernel/xiaomi/sm7435` tree (or the paths your device tree expects) before building the kernel.
 
 ## 🛠️ Building
 
