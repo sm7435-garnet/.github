@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sm7435-garnet/.github/main/profile/assets/banner.svg?v=4" alt="SM7435 Garnet — AOSP Kernel Sources" width="100%" />
+  <img src="https://raw.githubusercontent.com/sm7435-garnet/.github/main/profile/assets/banner.svg?v=5" alt="SM7435 Garnet — AOSP ROM Sources" width="100%" />
 </div>
 
 <div align="center">
