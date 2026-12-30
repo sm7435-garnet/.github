@@ -45,20 +45,6 @@ Source repositories needed to build **any AOSP-based ROM** on the **Xiaomi Redmi
 
 > `seventeen` → Android 17 · `sixteen-qpr2` → Android 16 QPR2
 
-## 🚀 Quick start
-
-### build:
-
-```bash
-source build/envsetup.sh
-breakfast garnet
-m bootimage dtboimage
-```
-
-## 🤝 Contributing
-
-Pull requests are welcome against the matching branch (`sixteen`, `seventeen`, `lineage-24.0`). Follow the Linux kernel coding style (`scripts/checkpatch.pl`) and test on a real `garnet` device.
-
 ## 📜 Credits & License
 
 - Thanks to the **LineageOS**, **Qualcomm**, **Xiaomi** and open-source kernel communities.
