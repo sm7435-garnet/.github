@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sm7435-garnet/.github/main/profile/assets/banner.svg?v=7" alt="SM7435 Garnet — Android ROM Sources" width="100%" />
+  <img src="https://raw.githubusercontent.com/sm7435-garnet/.github/main/profile/assets/banner.svg?v=8" alt="SM7435 Garnet — Android ROM Sources" width="100%" />
 </div>
 
 <div align="center">
